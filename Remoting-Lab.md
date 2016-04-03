@@ -1,4 +1,4 @@
-# Remoting Lab infra: 
+## Remoting Lab infra: 
   - 1 W10 client, 1 x Server Core DC, 1 x Server Core Member
   - DC is DNS server
 
