@@ -43,6 +43,7 @@ New-PSSession -ComputerName "AD01","MEMBER01"
 Get-PSSession (to check)I
 $all = Get-PSSession
 Invoke-Command -Session $all { get-eventlog System -EntryType error } -asjob | Tee-Object -Variable events
+#check the var:
 $events
 $events
 $events.childjobs
@@ -52,11 +53,12 @@ $data = Receive-Job $events -Keep
 The same, but now the script runs actually on the remote servers:
 
 ```Powershell
-$script = { start-job { Get-EventLog System -EntryType Error } -Name syserr }
+$script = { start-job { Get-EventLog System -EntryType Error } -Name events }
 icm $script -Session $all
-icm { get-job syserr } -session $all
-$allerrors = icm { receive-job syserr -keep } -session $all
-$allerrors | Group-Object Source -NoElement (verbergt de properties)
+icm { get-job events } -session $all
+$allerrors = icm { receive-job events -keep } -session $all
+#NoElement hides the elements
+$allerrors | Group-Object Source -NoElement 
 ```
 
 ### 5.The Second Hop problem (not applicable for domain controllers!)
