@@ -62,7 +62,7 @@ $allerrors = icm { receive-job events -keep } -session $all
 $allerrors | Group-Object Source -NoElement 
 ```
 
-### 5.The Second Hop problem (not applicable for domain controllers!)
+### 5.The Second Hop problem
 - Logon to the W10 client
 - Create shares on the domain controller and on the member server
 - Now try to Invoke-Command MEMBER01 { copy-item c:\temp\keys.txt \\AD01\share } 
