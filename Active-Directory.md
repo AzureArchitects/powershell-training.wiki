@@ -40,5 +40,5 @@ Get-ADUser admin | Set-DAccountPassword
 
 ```Powershell
 cd AD:
-cd "OU=NL,DC=MDS,DS=LOCAL"
+cd "OU=NL,DC=MDS,DC=LOCAL"
 ```
