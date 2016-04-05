@@ -1,3 +1,12 @@
+### Install domain controller
+
+```
+Add-WindowsFeature RSAT-AD-Powershell,AD-Domain-Services
+get-module -ListAvailable
+Get-Command -Module ADDSDeployment 
+Install-ADDSForest
+```
+
 ### Copy this csv:
 
 ```
