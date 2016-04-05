@@ -15,3 +15,10 @@ User01,Piet,Boekhouding,Utrecht,Contoso
 User02,Klaas,Facilitair,Utrecht,Contoso
 User03,Jan,Boekhouding,Gouda,Contoso
 ```
+
+### Create Users in OU
+
+```Powershell
+$users = Import-Csv .\users.csv 
+$users | New-AdUser -Path "OU=NL,DC=mds,DC=local"
+```
