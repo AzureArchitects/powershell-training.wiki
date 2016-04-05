@@ -34,6 +34,7 @@ $users | New-AdUser -Path "OU=NL,DC=mds,DC=local"
 new-aduser admin -Path "OU=NL,DC=mds,DC=local"
 Add-ADGroupMember -Identity "Domain Admins" -Members admin
 Get-ADUser admin | Set-DAccountPassword
+Enable-ADAccount admin
 ```
  
 ### Browse the AD with the AD provider
