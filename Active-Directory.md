@@ -7,6 +7,11 @@ Get-Command -Module ADDSDeployment
 Install-ADDSForest
 ```
 
+### Create OU
+```Powershell
+New-ADOrganizationalUnit NL
+```
+
 ### Copy this csv:
 
 ```
@@ -22,3 +27,12 @@ User03,Jan,Boekhouding,Gouda,Contoso
 $users = Import-Csv .\users.csv 
 $users | New-AdUser -Path "OU=NL,DC=mds,DC=local"
 ```
+
+### Create new domain admin
+
+```Powershell
+new-aduser admin -Path "OU=NL,DC=mds,DC=local"
+Add-ADGroupMember -Identity "Domain Admins" -Members admin
+Get-ADUser admin | Set-DAccountPassword
+```
+ 
