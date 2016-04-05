@@ -1,6 +1,6 @@
 ### Install domain controller
 
-```
+```Powershell
 Add-WindowsFeature RSAT-AD-Powershell,AD-Domain-Services
 get-module -ListAvailable
 Get-Command -Module ADDSDeployment 
