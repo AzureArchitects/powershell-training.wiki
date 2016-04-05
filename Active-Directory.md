@@ -36,3 +36,9 @@ Add-ADGroupMember -Identity "Domain Admins" -Members admin
 Get-ADUser admin | Set-DAccountPassword
 ```
  
+### Browse the AD with the AD provider
+
+```Powershell
+cd AD:
+cd "OU=NL,DC=MDS,DS=LOCAL"
+```
