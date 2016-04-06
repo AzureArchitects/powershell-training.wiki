@@ -17,11 +17,12 @@ Add-Computer -Domainname $domain  -DomainCredential $cred
 - Optional: try these commands as well to get the hang of it
 
 ```Powershell
+Enable-PSRemoting
 $session = New-PSSession -Computername AD01
 Invoke-Command -ScriptBlock { Get-Service wuauserv } -Session $session 
 Invoke-Command -ScriptBlock { Get-CimInstance Win32_OperatingSystem } -Session $session | select PSComputername, Caption,InstallDate | format-list 
 Invoke-Command -computerName AD01,MEMBER01 -command { Get-EventLog Security -newest 200 | Where { $_.EventID -eq 1212 }} 
-icm -Session $session { get-wmiObject -Class Win32_operatingsystem | select caption }  
+Invoke-Command -Session $session { get-wmiObject -Class Win32_operatingsystem | select caption }  
 ```
 
 ### 3. Implicit Remoting
