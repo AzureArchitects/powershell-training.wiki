@@ -12,3 +12,7 @@ $body+=$item.Group | Select-Object EventId,EntryType,Message
 }
 ConvertTo-HTML –Head $style –Body $body | Out-File Dump.html 
 ```
+
+###Styling met Twitter Bootstrap
+
+Zie css file en 
