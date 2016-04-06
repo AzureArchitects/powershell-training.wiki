@@ -17,5 +17,4 @@ ConvertTo-HTML –Head $style –Body $body | Out-File Dump.html
 
 Voer [https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1](https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1) dit script uit.
 
-Maak vervolgens een rapport met report.ps1 en bootstrap.css. [powershell-training/report.ps1](powershell-training/report.ps1)
-
+Maak vervolgens een rapport met report.ps1 en bootstrap.css. 
