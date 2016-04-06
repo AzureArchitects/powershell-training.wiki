@@ -20,7 +20,9 @@ De module Posh-Git [https://github.com/dahlbyk/posh-git](https://github.com/dahl
 Install-Module posh-git
 ```
 
+
 Edit je profile als volgt:
+
 
 ```Powershell
 Push-Location (Split-Path -Path $MyInvocation.MyCommand.Definition -Parent)
