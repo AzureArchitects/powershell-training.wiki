@@ -7,10 +7,45 @@ Chocolatey bevat Windows packages: [https://chocolatey.org/](https://chocolatey.
 
 **PsGet** is de Powershell Module gallery [http://psget.net/](http://psget.net/)
 
-### Installeer Msysgit dmv Chocolatey en OneGet:
+### Installeer Msysgit met OneGet:
 
 ```Powershell
 get-packageprovider -name chocolatey
 Install-Package msysgit -Force
+```
+
+De module Posh-Git [https://github.com/dahlbyk/posh-git](https://github.com/dahlbyk/posh-git) verzorgt Git en Powershell integratie waaronder een mooie prompt. Deze kan geinstalleerd worden met PsGet:
+
+``Powershell
 Install-Module posh-git
+```
+
+Edit je profile als volgt:
+
+```Powershell
+Push-Location (Split-Path -Path $MyInvocation.MyCommand.Definition -Parent)
+
+# Load posh-git module from current directory
+Import-Module .\posh-git
+
+# If module is installed in a default location ($env:PSModulePath),
+# use this instead (see about_Modules for more information):
+# Import-Module posh-git
+
+
+# Set up a simple prompt, adding the git prompt parts inside git repos
+function global:prompt {
+    $realLASTEXITCODE = $LASTEXITCODE
+
+    Write-Host($pwd.ProviderPath) -nonewline
+
+    Write-VcsStatus
+
+    $global:LASTEXITCODE = $realLASTEXITCODE
+    return "> "
+}
+
+Pop-Location
+
+Start-SshAgent -Quiet
 ```
