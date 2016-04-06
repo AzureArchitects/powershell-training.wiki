@@ -17,7 +17,7 @@ ConvertTo-HTML –Head $style –Body $body | Out-File Dump.html
 * Maak een rapport van alle services op je systeem en groepeer op $_.Status
 
 
-###Styling met Twitter Bootstrap
+###Styling met Twitter Bootstrap (Een HTML framework)
 
 Voer [https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1](https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1) dit script uit.
 
