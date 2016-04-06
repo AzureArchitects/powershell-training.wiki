@@ -17,7 +17,8 @@ ConvertTo-HTML –Head $style –Body $body | Out-File Dump.html
 * Maak een rapport van alle services op je systeem en groepeer op $_.Status
 
 
-###Styling met Twitter Bootstrap (Een HTML framework)
+###Styling met Twitter Bootstrap 
+Twitter Bootstrap is een frontend framework waarmee je snel en consistent HTML kunt stylen.
 
 Voer [https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1](https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1) dit script uit.
 
