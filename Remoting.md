@@ -66,7 +66,6 @@ $allerrors | Group-Object Source -NoElement
 ### 5.The Second Hop problem
 - Logon to the W10 client
 - Create shares on the domain controller and on the member server
-- Now try to Invoke-Command MEMBER01 { copy-item c:\temp\keys.txt \\AD01\share } 
 
 ```Powershell
 icm AD01 { new-item c:\share -ItemType 'Directory' } -Credential $cred
@@ -74,3 +73,32 @@ icm AD01 { New-SmbShare -Name share -Path c:\share -FullAccess everyone } -Crede
 icm MEMBER01 { new-item c:\temp -ItemType 'directory' } -Credential $cred
 icm MEMBER01 -Credential $cred { "herfhjghf345689345793406" | Out-File "c:\temp\keys.txt" }
 ```
+
+Run
+
+```Powershell
+Invoke-Command MEMBER01 { copy-item c:\temp\keys.txt \\AD01\share }
+```
+
+Werkt niet.
+
+Op de client:
+```Powershell
+Enable-WSManCredSSP -Role Client -DelegateComputer *
+```
+
+Op MEMBER01
+
+```Powershell
+Enable-WSManCredSSP -Role Server
+```
+
+En dan:
+
+```Powershell
+Invoke-Command MEMBER01 { copy-item c:\temp\keys.txt \\AD01\share } -Authentication CredSSP -Credential $cred
+```
+
+
+ 
+
