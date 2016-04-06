@@ -51,3 +51,9 @@ Pop-Location
 
 Start-SshAgent -Quiet
 ```
+
+### Clone de repo
+
+```Powershell
+git clone 
+```
