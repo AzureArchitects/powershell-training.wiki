@@ -16,7 +16,7 @@ Install-Package msysgit -Force
 
 De module Posh-Git [https://github.com/dahlbyk/posh-git](https://github.com/dahlbyk/posh-git) verzorgt Git en Powershell integratie waaronder een mooie prompt. Deze kan geinstalleerd worden met PsGet:
 
-``Powershell
+```Powershell
 Install-Module posh-git
 ```
 
