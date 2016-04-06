@@ -1,3 +1,5 @@
+###ConvertTo-HTML -Fragment -As Table
+
 ```Powershell
 $groups = Get-EventLog System | Group-Object EntryType
 $style = "<style> table,th,td { border-width: 1px; border-style: solid; border-color: grey; } </style>"
