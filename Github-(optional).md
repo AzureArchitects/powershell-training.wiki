@@ -52,8 +52,8 @@ Pop-Location
 Start-SshAgent -Quiet
 ```
 
-### Clone de repo
+### Clone een repo
 
 ```Powershell
-git clone 
+git clone https://github.com/AzureArchitects/powershell-training.git
 ```
