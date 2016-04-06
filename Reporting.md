@@ -15,4 +15,4 @@ ConvertTo-HTML –Head $style –Body $body | Out-File Dump.html
 
 ###Styling met Twitter Bootstrap
 
-Zie css file en 
+Voer op de domaincontroller [https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1](https://github.com/AzureArchitects/powershell-training/blob/master/AD_CSV_methode_1.ps1) dit script uit.
