@@ -7,8 +7,7 @@ $body = ""
 ForEach ($item in $groups) 
 {
 $body+= "<h1>$($item.name)</h1>"
-$body+=$item.Group | Select-Object EventId,EntryType,Message
- | ConvertTo-HTML –Fragment –As Table
+$body+=$item.Group | Select-Object EventId,EntryType,Message | ConvertTo-HTML –Fragment –As Table
 }
 ConvertTo-HTML –Head $style –Body $body | Out-File Dump.html 
 ```
