@@ -14,6 +14,12 @@ get-packageprovider -name chocolatey
 Install-Package msysgit -Force
 ```
 
+### Clone een repo
+
+```Powershell
+git clone https://github.com/AzureArchitects/powershell-training.git
+```
+
 ### Installeer Posh-Git
 De module Posh-Git [https://github.com/dahlbyk/posh-git](https://github.com/dahlbyk/posh-git) verzorgt Git en Powershell integratie waaronder een mooie prompt. Deze kan geinstalleerd worden met PsGet:
 
@@ -53,8 +59,8 @@ Pop-Location
 Start-SshAgent -Quiet
 ```
 
-### Clone een repo
+Resultaat:
 
-```Powershell
-git clone https://github.com/AzureArchitects/powershell-training.git
-```
+![](http://haacked.com/images/haacked_com/WindowsLiveWriter/Git-Smooth-with-PowerShell_94DB/posh-git-info_2.png)
+
+
