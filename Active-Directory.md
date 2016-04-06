@@ -33,7 +33,7 @@ $users | New-AdUser -Path "OU=NL,DC=mds,DC=local"
 ```Powershell
 new-aduser admin -Path "OU=NL,DC=mds,DC=local"
 Add-ADGroupMember -Identity "Domain Admins" -Members admin
-Get-ADUser admin | Set-DAccountPassword
+Get-ADUser admin | Set-ADAccountPassword
 Enable-ADAccount admin
 ```
  
