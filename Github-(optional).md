@@ -10,8 +10,9 @@ Chocolatey bevat Windows packages: [https://chocolatey.org/](https://chocolatey.
 ### Installeer Msysgit met OneGet
 
 ```Powershell
-get-packageprovider -name chocolatey
-Install-Package msysgit -Force
+Import-Module PackageManagement
+Get-PackageSource -Provider chocolatey
+Install-Package git -Force
 ```
 
 ### Clone een repo
