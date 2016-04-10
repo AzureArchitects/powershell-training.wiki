@@ -28,8 +28,14 @@ De module Posh-Git [https://github.com/dahlbyk/posh-git](https://github.com/dahl
 Install-Module posh-git
 ```
 
+Create a Powershell profile (or edit your existing profile)
 
-Edit je profile als volgt:
+```Powershell
+new-item $profile -force
+notepad $profile
+```
+
+Copy this code
 
 
 ```Powershell
@@ -58,6 +64,8 @@ function global:prompt {
 Pop-Location
 
 Start-SshAgent -Quiet
+
+cd ~
 ```
 
 Resultaat:
