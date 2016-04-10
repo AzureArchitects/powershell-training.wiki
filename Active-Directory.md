@@ -4,7 +4,7 @@
 Add-WindowsFeature RSAT-AD-Powershell,AD-Domain-Services
 get-module -ListAvailable
 Get-Command -Module ADDSDeployment 
-Install-ADDSForest
+Install-ADDSForest -DomainName mds.local #or whatever name
 ```
 
 ### Create OU
