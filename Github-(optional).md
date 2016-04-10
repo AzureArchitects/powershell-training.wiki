@@ -12,7 +12,7 @@ Chocolatey bevat Windows packages: [https://chocolatey.org/](https://chocolatey.
 ```Powershell
 Import-Module PackageManagement
 Get-PackageSource -Provider chocolatey
-Install-Package git -Force
+Install-Package git
 ```
 
 ### Clone een repo
