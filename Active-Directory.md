@@ -43,3 +43,17 @@ Enable-ADAccount admin
 cd AD:
 cd "OU=NL,DC=MDS,DC=LOCAL"
 ```
+
+### Add Computer to domain
+Make sure DNS is correctly configured
+
+```Powershell
+
+# rename-computer
+
+$cred = Get-Credential
+Add-Computer -DomainName mds.local -Credential $cred
+
+# restart-computer
+
+```
