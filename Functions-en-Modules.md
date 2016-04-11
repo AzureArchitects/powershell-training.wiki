@@ -11,7 +11,7 @@ Function Get-MDSMessage {
       .PARAMETER Message
       Specifies the Message
       .EXAMPLE
-      Get-MDSessage  -Message “Haai”
+      Get-MDSMessage  -Message “Haai” 
 
   #>
 
