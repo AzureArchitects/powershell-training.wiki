@@ -35,7 +35,9 @@ Get-Command -Module MessageModule
 Get-Help Get-MDSMessage -Full
 ```
 
-####Voorbeeld ValueFromPipelineByPropertyName
+####Voorbeeld functie met ValueFromPipelineByPropertyName
+
+Probeer alle users in AD een bericht te sturen met onderstaande functie:
 
 ```Powershell
 
