@@ -35,7 +35,7 @@ WebServerConfig -OutPutPath C:\dsc
 ```
 
 #### MOF toepassen
-```
+```Powershell
 Start-DscConfiguration -Path C:\DSC -Wait -Verbose -Credential 
 ```
 
