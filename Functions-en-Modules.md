@@ -37,8 +37,8 @@ Get-Help Get-MDSMessage -Full
 
 ####Voorbeeldfunctie met ValueFromPipelineByPropertyName
 
-Maak de HELP compleet
-Probeer alle users in AD een bericht te sturen met onderstaande functie
+* Maak de HELP compleet
+* Probeer alle users in AD een bericht te sturen met onderstaande functie
 
 ```Powershell
 
