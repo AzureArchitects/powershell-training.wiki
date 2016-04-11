@@ -36,6 +36,7 @@ Get-Help Get-MDSMessage -Full
 ```
 
 ####
+Onderstaande code is iets aangepast. Probeer alle AD users een bericht te sturen.
 
 ```Powershell
 
@@ -62,8 +63,7 @@ Function Get-MDSMessage {
 		
 	
     process{
-    Write-Host "Dear $GivenName, here is a message:"
-    Write-Host $message
+    Write-Host "Dear $GivenName, $message"
     }
 }
 
