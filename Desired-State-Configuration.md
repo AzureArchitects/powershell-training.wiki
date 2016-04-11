@@ -1,3 +1,9 @@
+#### Een MOF file genereren
+* Log in met op een domain joined Windows 10 client
+* Maak een folder c:\dsc
+* Voer onderstaand script uit (verander de naam van de server)
+
+
 ```Powershell
 Configuration WebServerConfig 
 {
@@ -27,3 +33,11 @@ Configuration WebServerConfig
 
 WebServerConfig -OutPutPath C:\dsc
 ```
+
+#### MOF toepassen
+```
+Start-DscConfiguration -Path C:\DSC -Wait -Verbose -Credential 
+```
+
+#### Controle
+Controleer of de web server is geinstalleerd.
