@@ -1,4 +1,5 @@
-Simple example:
+1.
+Sla deze functie op als MessageModule.psm1
 
 ```Powershell
 Function Get-MDSMessage {
@@ -11,7 +12,7 @@ Function Get-MDSMessage {
       .PARAMETER Message
       Specifies the Message
       .EXAMPLE
-      Get-MDSMessage  -Message “Haai” 
+      Get-MDSMessage  -Message "Haai"
 
   #>
 
