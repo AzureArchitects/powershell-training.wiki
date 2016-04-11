@@ -35,8 +35,7 @@ Get-Command -Module MessageModule
 Get-Help Get-MDSMessage -Full
 ```
 
-####
-Onderstaande code is iets aangepast. Probeer alle AD users een bericht te sturen.
+####Voorbeeld ValueFromPipelineByPropertyName
 
 ```Powershell
 
@@ -50,7 +49,7 @@ Function Get-MDSMessage {
       .PARAMETER Message
       Specifies the Message
       .EXAMPLE
-      Get-MDSessage  -Message “Haai”
+      Get-MDSMessage  -Message 'Haai'
 
   #>
 
