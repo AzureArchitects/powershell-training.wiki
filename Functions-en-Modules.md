@@ -28,3 +28,12 @@ Function Get-MDSMessage {
 }
 
 ```
+
+2. Importeer de Module en controleer de Cmdlets en de help.
+```
+.\Import-Module .\MessageModule.psm1
+Get-Command -Module MessageModule
+Get-Help Get-MDSMessage -Full
+```
+
+
