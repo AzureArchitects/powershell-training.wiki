@@ -1,5 +1,4 @@
-1.
-Sla deze functie op als MessageModule.psm1
+####Sla deze functie op als MessageModule.psm1
 
 ```Powershell
 Function Get-MDSMessage {
@@ -29,11 +28,43 @@ Function Get-MDSMessage {
 
 ```
 
-2. Importeer de Module en controleer de Cmdlets en de help.
-```
+####Importeer de Module en controleer de Cmdlets en de help.
+```Powershell
 .\Import-Module .\MessageModule.psm1
 Get-Command -Module MessageModule
 Get-Help Get-MDSMessage -Full
 ```
 
+####
 
+```Powershell
+
+Function Get-MDSMessage {
+	
+  <#
+      .SYNOPSIS
+      Displays a message
+      .DESCRIPTION
+      Displays a message of choice to make everyone feel happy
+      .PARAMETER Message
+      Specifies the Message
+      .EXAMPLE
+      Get-MDSessage  -Message “Haai”
+
+  #>
+
+  param(
+    [Parameter(Mandatory=$true,ValueFromPipeline=$true)]	
+    [string]$Message,	
+    [Parameter(Mandatory=$true,ValueFromPipelineByPropertyName=$true)]	
+    [string]$GivenName	
+  )
+		
+	
+    process{
+    Write-Host "Dear $GivenName, here is a message:"
+    Write-Host $message
+    }
+}
+
+```
