@@ -1,3 +1,5 @@
+###CIM Explorer
+
 ```Powershell
 Function Get-MDSCimClassProperties {
 
@@ -24,4 +26,22 @@ Function Get-MDSCimClassProperties {
 }
 
 Get-MDSCimClassProperties -classname '' -outfile 'dump3.html' 
+```
+
+### NIC info
+
+```Powershell
+
+Get-CimClass –ClassName *network*
+
+Get-CimClass –ClassName` Win32_NetworkAdapterConfiguration`
+ | Select -ExpandProperty CimClassProperties`
+ | Select Name 
+
+$nics = Get-CimInstance –ClassName Win32_NetworkAdapterConfiguration 
+
+
+$nics[0].MacAddress
+$nics[0].IpAddress
+$nics[0].Caption
 ```
