@@ -91,6 +91,9 @@ Function Get-MDSNetInventory {
 }
 
 Get-MDSInventory 
+
+#
+Get-MDSInventory | select-object ComputerName,MacAddress,Caption,@{n='IP';e={[string]::join('-', ($_.IPAddress))}} | Export-csv dump.csv -NoTypeInformation
 ```
 
 
