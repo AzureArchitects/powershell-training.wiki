@@ -1,5 +1,7 @@
 ###CIM Explorer
 
+Voer de volgende functie uit en check CIM classes en properties op je machine.
+
 ```Powershell
 Function Get-MDSCimClassProperties {
 
@@ -30,6 +32,8 @@ Get-MDSCimClassProperties -classname '' -outfile 'dump3.html'
 
 ### NIC info
 
+Hoe kan ik informatie vergaren over network interfaces?
+
 ```Powershell
 
 Get-CimClass –ClassName *network*
@@ -44,4 +48,51 @@ $nics = Get-CimInstance –ClassName Win32_NetworkAdapterConfiguration
 $nics[0].MacAddress
 $nics[0].IpAddress
 $nics[0].Caption
+
 ```
+
+Voer de volgende functie uit voor alle PC's in AD (of alleen voor je eigen machine):
+
+```Powershell
+# Enable-PSRemoting
+# Set-WSManQuickConfig -SkipNetworkProfileCheck
+Function Get-MDSNetInventory {
+
+  param(
+  
+    [Parameter(ValueFromPipeLine=$true)]
+    [string]$Computername = $env:computername
+    )
+  
+    BEGIN{}
+    PROCESS{
+      $result = @()
+      
+      $nics = Get-CimInstance -Classname Win32_NetworkAdapterConfiguration -ComputerName $Computername
+      
+      foreach ($n in $nics) {
+        $object = [pscustomobject]@{
+                  computername = $computerName;
+                  MacAddress = $n.MACAddress;
+                  IPAddress = $n.IPAddress;
+                  Caption = $n.Caption; 
+    
+          }
+           $result += $object
+        }
+        
+        Write-Output $result
+           
+      }
+      
+     
+    END{}
+
+}
+
+Get-MDSInventory 
+```
+
+
+
+
