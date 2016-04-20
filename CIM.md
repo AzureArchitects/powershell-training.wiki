@@ -56,7 +56,7 @@ Voer de volgende functie uit voor alle PC's in AD (of alleen voor je eigen machi
 ```Powershell
 # Enable-PSRemoting
 # Set-WSManQuickConfig -SkipNetworkProfileCheck
-Function Get-MDSNetInventory {
+Function Get-MDSInventory {
 
   param(
   
@@ -93,7 +93,7 @@ Function Get-MDSNetInventory {
 Get-MDSInventory 
 
 #
-Get-MDSInventory | select-object ComputerName,MacAddress,Caption,@{n='IP';e={[string]::join('-', ($_.IPAddress))}} | Export-csv dump.csv -NoTypeInformation
+Get-MDSInventory | select-object ComputerName,MacAddress,Caption,@{n='IP';e={[string]::join(',', ($_.IPAddress))}} | Export-csv dump.csv -NoTypeInformation
 ```
 
 
