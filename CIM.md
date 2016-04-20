@@ -23,8 +23,5 @@ Function Get-MDSCimClassProperties {
     ConvertTo-HTML –Head $style –Body $body | Out-File $outfile 
 }
 
-
 Get-MDSCimClassProperties -classname '' -outfile 'dump3.html' 
-
-
 ```
