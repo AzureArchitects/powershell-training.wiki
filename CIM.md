@@ -97,5 +97,12 @@ Get-MDSInventory | select-object ComputerName,MacAddress,Caption,@{n='IP';e={[st
 ```
 
 
+###Extra: de 'join' method
+Deze wordt gebruikt om een array te groeperen. Er zijn meer IP addressen per NIC (IPv6 en IPv4). De IPAdress property bestaat niet uit een enkele value, maar uit een array. Deze kunnen we 'concatenaten' met [string]::join(separator,value).
+ 
+https://blogs.technet.microsoft.com/heyscriptingguy/2014/07/16/join-me-in-a-few-string-methods-using-powershell/
+
+
+
 
 
