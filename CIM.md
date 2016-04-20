@@ -103,6 +103,8 @@ Deze wordt gebruikt om een array te groeperen. Er zijn meer IP addressen per NIC
 https://blogs.technet.microsoft.com/heyscriptingguy/2014/07/16/join-me-in-a-few-string-methods-using-powershell/
 
 
+http://blog.millersystems.com/powershell-exporting-multi-valued-attributes-via-export-csv-cmdlet/
+
 
 
 
